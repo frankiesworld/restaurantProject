@@ -1,0 +1,1 @@
+export const greeting = "Welcome to the one and only Lao Restaurant in the 805";
