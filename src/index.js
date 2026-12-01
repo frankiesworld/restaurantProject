@@ -1,6 +1,5 @@
-import { greeting } from "./greeting.js";
+import { makeHomePage } from "./home.js";
 import "./styles.css";
 
 
-
-console.log(greeting);
+makeHomePage();
