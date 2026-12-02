@@ -5,6 +5,7 @@ body {
     background-position: center;
     min-height: 100vh;
     margin: 0;
+    font-family: 'Noto Sans', sans-serif;
 }
 
 header {
@@ -43,14 +44,14 @@ header {
 
 .home-container p {
     font-size: 2rem;
-    padding-top: 1rem;
+    padding-bottom: 1rem;
 }
 
 .home-container img {
     width: 200px;
     height: 200px;
-    margin-top: 8rem;
     border-radius: 30%;
+    margin-top: 2rem;
 }
 
 .home-container img:hover {
@@ -60,4 +61,67 @@ header {
 
 h1 {
     font-size: 8rem;
+    margin-bottom: 3.5rem;
+}
+
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.849);
+    font-size: 20px;
+    background-color: rgba(3, 37, 21, 0.5);
+}
+
+.item-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid rgba(78, 7, 7, 0.8);
+    position: relative;
+}
+
+.item-container:last-child {
+    border-bottom: none;
+}
+
+.item-img {
+    position: absolute;
+    top: 0;
+    left: 100%;          /* just to the right of the card */
+    width: 250px;
+    z-index: 10;          /* sits above other content */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none; /* the hidden image can't block clicks */
+    transition: opacity 0.3s;
+}
+
+.item-container:hover .item-img {
+    opacity: 1;
+    visibility: visible;
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.849);
+    font-size: 20px;
+    background-color: rgba(3, 37, 21, 0.5);
+    margin-top: 10%;
+}
+
+.contact-container h2 {
+    font-size: 3rem;
+}
+
+.contact-container p {
+    border-bottom:  2px solid rgba(78, 7, 7, 0.8);;
 }

@@ -22,11 +22,4 @@ contactBtn.addEventListener('click', () => {
 });
 
 
-
-
-
-
-
 makeHomePage();
-makeMenuPage();
-makeContactPage();
